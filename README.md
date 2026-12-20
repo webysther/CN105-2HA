@@ -24,7 +24,7 @@ It is based on **Echavet** software, and **ESP32 C3 Super Mini** controller.
 >
 > <br>
 
-# 🚨 Over 1 300 controllers sold worldwide !
+# 🚨 Over 2 500 controllers sold worldwide !
 
 <br>
 <br>
@@ -85,8 +85,10 @@ It is based on **Echavet** software, and **ESP32 C3 Super Mini** controller.
 * MSZ-EF09NA
 * MSZ-EF15NA
 * MSZ-EF35VEB
+* MSZ-EF35VE3W-E1
 * MSZ-EF42VE
 * MSZ-EF50VE
+
 
 ### MSZ-FH Series
 
@@ -134,6 +136,11 @@ It is based on **Echavet** software, and **ESP32 C3 Super Mini** controller.
 
 * MSZ-SF35VE3
 * MSZ-SF50VE3
+* MSZ-SF15VA-E4
+
+### MXZ Series
+
+* MXZ-2F42VF
 
 ### PEFY Series
 
@@ -144,18 +151,14 @@ It is based on **Echavet** software, and **ESP32 C3 Super Mini** controller.
 * SEZ-KD25VAQ
 * SEZ-M50DAL
 
----
+<br>
 
-## ⚠️ Special Cases
+**Fonctionne également avec ces modèles (retours d'utilisateurs) mais la vitesse de transmission doit être mise à 9600 bauds :**
 
-### PEH-6EAK
-
-**Please contact me before ordering.**
-
-This is an older model that requires a slightly different configuration.
-
-### MSZ-A24NA
-
-**Please contact me before ordering for compatibility confirmation.**
+* PEA-RP125EA 
+* MSZ-FA25VA
+* MSZ-FD35VA
+* MSZ-GC22VA
+* SEZ-KD71VA
 
 ---
